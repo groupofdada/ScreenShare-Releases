@@ -5,8 +5,8 @@
 [![16 KB Aligned](https://img.shields.io/badge/Memory-16%20KB%20Page%20Aligned-success?style=for-the-badge)](https://developer.android.com/guide/practices/page-sizes)
 [![Cost](https://img.shields.io/badge/%E2%82%B90%20Server-Hybrid%20P2P-critical?style=for-the-badge)](https://groupofdada.com)
 
-> **Official Public APK Distribution Repository** for **ScreenShare P2P** by [Group of Dada](https://groupofdada.com) (Sudip Pal).  
-> Source code is maintained privately; this repository distributes only signed release APKs and release notes.
+> **Official Public APK Distribution** for **ScreenShare P2P** by [Group of Dada](https://groupofdada.com) (Sudip Pal).  
+> Source code is private; this repository hosts signed Android APK releases and user guides.
 
 ---
 
@@ -14,36 +14,64 @@
 
 👉 **[Download ScreenShare P2P v1.1.26.6 APK](https://github.com/groupofdada/ScreenShare-Releases/releases/latest)**
 
-- **File:** `ScreenShare-P2P-v1.1.26.6.apk` (`48.57 MB`)
-- **Version:** `1.1.26.6` (`versionCode: 1`)
-- **SHA-256:** `EBBFBE8C0E072340ED5695CF566C103A433474D5A20D9F76CDEB19D21F421D0D`
-
-### Installation Steps
-1. Download **`ScreenShare-P2P-v1.1.26.6.apk`** from the [Releases](https://github.com/groupofdada/ScreenShare-Releases/releases) page.
-2. Open the APK on your Android phone (Android 11 to Android 16) and allow **Install unknown apps** if prompted.
-3. To allow remote touch/swipe control on the phone being controlled, enable **ScreenShare P2P** in **Settings → Accessibility**.
+* **APK File:** `ScreenShare-P2P-v1.1.26.6.apk` (`48.57 MB`)
+* **Version:** `1.1.26.6` (Android 11 to Android 16)
 
 ---
 
-## ✨ What's New in v1.1.26.6
+## 📥 Step-by-Step Installation Guide
 
-* **1-Month Trusted Devices & Last Connected History**:
-  * After your first manual **Allow Control** confirmation, both phones establish a 30-day Keystore-encrypted trust bond (`AES-256-GCM` + `HMAC-SHA256`).
-  * Both phones display a **Last Connected Devices** list (`Trusted • Xd left` badge, relative time, instant **Connect** and **Revoke** buttons).
-  * Next time the host simply taps **Broadcast My Screen**, the trusted peer connects directly from history—zero pairing code and zero repeated confirmation popups.
-* **Live 45s Trust Confirmation Countdown & Seamless Accessibility**:
-  * In-app **Confirm Remote Control** dialog displays a live `Expires in Xs` progress bar and button countdown alongside the native notification countdown chronometer (`45s` window).
-  * Reactive Accessibility status check hides setup once enabled, and cold-cache Firebase transaction race fix ensures reliable first-tap connections.
-* **Hybrid Connection Modes (₹0 Cost) & Live Control Notification**:
-  * Works over both **Local Wi-Fi / Hotspot** (`port 8282`) and **Cross-Network Internet** (6-digit Pairing Code / Trusted Rendezvous WebRTC).
-  * Ongoing notification always displays **"Controlled by: <Device Name>"** (`• Trusted` badge when auto-approved) with one-tap **Disconnect** and **Stop Broadcast**.
+> Install the APK on **both** Android phones (the phone to be shared and the phone controlling it).
+
+1. **Download APK:** Tap **[Download ScreenShare P2P v1.1.26.6 APK](https://github.com/groupofdada/ScreenShare-Releases/releases/latest)** above and open the downloaded `ScreenShare-P2P-v1.1.26.6.apk`.
+2. **Allow App Install:** If Android asks, turn ON **Allow from this source** / **Install unknown apps** and tap **Install**.
+3. **Allow Notification Permission:** Open **ScreenShare P2P** and grant Notification permission when prompted (required for live trust alerts and disconnect controls).
+4. **Enable Remote Touch Control (One-Time Setup on Phone Being Controlled):**
+   * On the home screen, tap **Remote Touch Control: Setup** (or open **Phone Settings → Accessibility → Downloaded Apps**).
+   * Turn ON **ScreenShare P2P**.
+   * *Note (Android 13+ / Xiaomi / POCO):* If **ScreenShare P2P** is greyed out, go to **Settings → Apps → ScreenShare P2P → ⋮ (top-right) → Allow restricted settings**, then return to Accessibility and turn it ON.
+   * Once enabled, the Setup card stays hidden automatically.
 
 ---
 
-## 🔒 Privacy & Permissions Disclosure
+## 🚀 How to Use (Step-by-Step)
 
-* **Accessibility Service (`RemoteInputAccessibilityService`)**: Used exclusively to inject remote taps and swipe gestures during a session that you explicitly approved. ScreenShare P2P never reads, logs, or uploads keystrokes, passwords, or screen content.
-* **Screen Capture (`MediaProjection`)**: Video is streamed directly device-to-device (or encrypted P2P WebRTC) with zero server video recording.
+### Method 1: First-Time Connect Across Any Internet / Mobile Data
+1. **On Host Phone (phone whose screen you want to share):**
+   * Open **ScreenShare P2P** and tap **Broadcast My Screen**.
+   * Confirm the Android **"Start recording or casting"** prompt.
+   * A **6-digit Pairing Code** appears on screen.
+2. **On Controller Phone (phone taking control):**
+   * Open **ScreenShare P2P** → **Connect by Code**.
+   * Enter the **6-digit code** shown on the Host phone and tap **Connect**.
+3. **Approve Trust Once (Host Phone):**
+   * A **Confirm Remote Control** popup (45-second countdown) and heads-up notification appear on the Host phone showing the Controller device name.
+   * Tap **Allow Control**. Live video and remote touch/swipe control begin immediately.
+   * Both phones automatically save a **30-day trusted bond**.
+
+### Method 2: Quick Connect from History (Next Time — No Code Needed!)
+Once two phones have connected and approved each other once, they stay trusted for **30 days**:
+1. **Host Phone:** Simply open **ScreenShare P2P** and tap **Broadcast My Screen**. (No need to share the 6-digit code!)
+2. **Controller Phone:** Look under **Last Connected Devices** on the home screen and tap **Connect** on your trusted phone.
+3. Video streaming and touch control start **automatically** with zero repeated confirmation popups.
+
+### Method 3: Offline Same Wi-Fi / Hotspot Mode (Zero Internet)
+1. Connect both phones to the same Wi-Fi router, or turn on one phone's **Hotspot** and connect the other phone to it.
+2. Tap **Broadcast My Screen** on the Host phone.
+3. On the Controller phone, tap **Connect** beside the detected phone under **Nearby Phones on Same Wi-Fi**.
+4. Approve once (first time only); future local connections auto-connect within 30 days.
+
+### Controls, Safety & Disconnect
+* **Floating Control HUD:** While viewing a remote phone, tap the top floating pill (**Live Remote**) to pause/resume touch control, open **Picture-in-Picture (PiP)**, or **Disconnect**.
+* **Live Control Notification (Host Phone):** Whenever someone is controlling your phone, your notification shade shows **`Screen Sharing Active — Controlled by: <Device Name>`** with instant **Disconnect** and **Stop Broadcast** buttons.
+* **Revoke Trust Anytime:** Tap the **Delete (🗑)** icon on any phone card inside **Last Connected Devices** to immediately cancel its 30-day trust and disconnect active access.
+
+---
+
+## 🔒 Privacy & Permissions
+
+* **Accessibility Service:** Used strictly to perform remote taps, swipes, and navigation actions during sessions you approve. ScreenShare P2P never reads, logs, or uploads passwords, keystrokes, or screen content.
+* **Screen Capture (`MediaProjection`):** Streamed peer-to-peer with zero server recording.
 
 ---
 
