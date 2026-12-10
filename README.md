@@ -10,8 +10,8 @@
 
 | Platform | File | Who Needs It |
 |---|---|---|
-| **Windows 10 / 11 (x64)** | `ScreenShareP2P-Setup-v1.0.26.1.exe` | Standard Windows installer (creates Desktop shortcut & Firewall rule option) |
-| **Windows 10 / 11 Portable** | `ScreenShareP2P-Portable-v1.0.26.1.zip` | Unzip and run `ScreenShareP2P.exe` without installing |
+| **Windows 10 / 11 (x64)** | `ScreenShareP2P-Setup-v1.1.26.1.exe` | Standard Windows installer (creates Desktop shortcut & Firewall rule option) |
+| **Windows 10 / 11 Portable** | `ScreenShareP2P-Portable-v1.1.26.1.zip` | Unzip and run `ScreenShareP2P.exe` without installing |
 | **Android (11 – 16)** | `app-direct-release.apk` | Direct Android installer (Universal ARM/ARM64 APK) |
 
 > **Slim On-Demand Distribution:** You do **not** have to hunt separately for the phone APK if you already installed the Windows app. Open **ScreenShare P2P** on Windows and click **"Send App to Phone"** — it automatically downloads the latest Android APK on demand and installs it via **USB** or **Wi-Fi QR Code**.
@@ -50,3 +50,4 @@
 - Website & Privacy Policy: [https://groupofdada.com/privacy/screenshare](https://groupofdada.com/privacy/screenshare)
 - Terms of Use: [https://groupofdada.com/terms/screenshare](https://groupofdada.com/terms/screenshare)
 - Support: `support@groupofdada.com` · WhatsApp: `+91 90642 55653`
+

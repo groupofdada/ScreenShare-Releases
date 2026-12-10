@@ -4,11 +4,11 @@
 
 1. **Started on Android Phone?**
    - Tap **"Also Works on Windows PC"** on the Home screen (or go to **Settings → Windows PC Companion**).
-   - Direct APK users land directly on [Latest Releases](https://github.com/groupofdada/ScreenShare-Releases/releases/latest) to grab `ScreenShareP2P-Setup-v1.0.26.1.exe`.
+   - Direct APK users land directly on [Latest Releases](https://github.com/groupofdada/ScreenShare-Releases/releases/latest) to grab `ScreenShareP2P-Setup-v1.1.26.1.exe`.
    - Play Store users open [groupofdada.com](https://groupofdada.com) to get the official Windows companion download.
 
 2. **Started on Windows PC?**
-   - Run `ScreenShareP2P-Setup-v1.0.26.1.exe` (`~50 MB`, lightweight installer — no bloated APK inside).
+   - Run `ScreenShareP2P-Setup-v1.1.26.1.exe` (`~50 MB`, lightweight installer — no bloated APK inside).
    - Need the app on a phone? Click **"Send App to Phone"** inside the Windows app:
      - **If phone is plugged via USB:** Click **Install via USB (ADB)** after it finishes downloading.
      - **No USB cable:** Click **Scan QR on Phone Wi-Fi** and scan with your phone camera (keep phone & PC on the same Wi-Fi/Hotspot).
@@ -33,3 +33,4 @@ ScreenShare P2P automatically picks the fastest available transport for any devi
   Ensure Host clicked **Broadcast My Screen** and Windows Firewall allowed private network access when prompted (or enable the Firewall task during installation).
 - **Trusted Reconnect Without Code:**
   Check **"Remember & trust this device for 30 days"** when approving a connection. Future sessions connect in one click from **Devices**. You can revoke trust anytime using the trash icon on the device card or from the active notification.
+
